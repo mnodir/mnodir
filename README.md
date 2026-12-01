@@ -1,5 +1,5 @@
-<img width="542" height="478" alt="snow-globe" src="https://github.com/user-attachments/assets/e6d5b1e7-ce98-4776-a342-faf278a99f7d" />
 <img width="792" height="456" alt="aurora-cabin-snowfall (1)" src="https://github.com/user-attachments/assets/9b6f9077-2bcf-4d5d-8692-345e99604d10" />
+<img width="542" height="478" alt="snow-globe" src="https://github.com/user-attachments/assets/e6d5b1e7-ce98-4776-a342-faf278a99f7d" />
 <div align="center">
   <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
 </div>
