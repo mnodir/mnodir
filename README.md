@@ -1,4 +1,4 @@
-https://www.ascii-magic.com/ascii/use/wallpapers?device=1080
+<img width="1920" height="1080" alt="fuji-dawn-lake-1920x1080" src="https://github.com/user-attachments/assets/469945e2-f08c-4785-bd4d-a912b0af47ba" />
 <img width="792" height="456" alt="aurora-cabin-snowfall (1)" src="https://github.com/user-attachments/assets/9b6f9077-2bcf-4d5d-8692-345e99604d10" />
 <div align="center">
   <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
