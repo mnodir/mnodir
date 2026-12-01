@@ -1,3 +1,4 @@
+![Uploading aurora-cabin-snowfall (1).gif…]()
 <!-- Aurora Cabin Snowfall Banner -->
 <div align="center">
   <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
