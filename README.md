@@ -1,5 +1,5 @@
-<img width="792" height="456" alt="aurora-cabin-snowfall (1)" src="https://github.com/user-attachments/assets/9b6f9077-2bcf-4d5d-8692-345e99604d10" />
-<img width="542" height="478" alt="snow-globe" src="https://github.com/user-attachments/assets/e6d5b1e7-ce98-4776-a342-faf278a99f7d" />
+<img width="672" height="383" alt="infra-plan-diff" src="https://github.com/user-attachments/assets/a13966c5-f665-4548-b73c-593689cd2f71" />
+<img width="600" height="311" alt="terminal-session" src="https://github.com/user-attachments/assets/8757406d-fa3b-4194-90c9-f713ee0c34c7" />
 <div align="center">
   <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
 </div>
