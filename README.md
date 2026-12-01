@@ -18,7 +18,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 Currently building: Web platforms, e-commerce solutions (`zaminjob`, `kulchauz`), and Telegram bots.
-- 🌱 Focused on: Full-stack web development, AI-assisted workflows, and clean, distraction-free UI.
+- 🌱 Focused on: Software Engineer &Vweb development, AI-assisted workflows, and clean, distraction-free UI.
 - 💡 Open to: Freelance projects, practical collaborations, and continuous learning.
 
 ---
