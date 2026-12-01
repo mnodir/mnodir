@@ -1,5 +1,5 @@
-<img width="672" height="383" alt="infra-plan-diff" src="https://github.com/user-attachments/assets/a13966c5-f665-4548-b73c-593689cd2f71" />
 <img width="600" height="311" alt="terminal-session" src="https://github.com/user-attachments/assets/8757406d-fa3b-4194-90c9-f713ee0c34c7" />
+<img width="672" height="383" alt="infra-plan-diff" src="https://github.com/user-attachments/assets/a13966c5-f665-4548-b73c-593689cd2f71" />
 <div align="center">
   <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
 </div>
