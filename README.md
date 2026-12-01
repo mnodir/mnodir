@@ -1,7 +1,6 @@
- <img src="https://streak-stats.demolab.com?user=mnodir&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<!-- Aurora Cabin Snowfall Banner -->
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/c9627f26-4e8f-4054-94eb-72b71acf69b9" alt="Aurora Cabin Snowfall" width="100%" />
+  <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
 </div>
 
 <br />
@@ -53,3 +52,5 @@
 ### 📈 Contribution Activity & Analytics
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=mnodir&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
