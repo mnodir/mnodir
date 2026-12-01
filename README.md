@@ -20,15 +20,15 @@
   <img src="https://komarev.com/ghpvc/?username=mnodir&label=Views&color=0D1117&style=for-the-badge" alt="Profile Views" />
 </div>
 
----
+<br />
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently building:** Web platforms, e-commerce solutions (`zaminjob`, `kulcha`), and Telegram bots.
-- 🌱 **Focused on:** Full-stack web development, AI-assisted workflows, and clean, distraction-free UI.
-- 💡 **Open to:** Freelance projects, practical collaborations, and continuous learning.
+- 🔭 Currently building: Web platforms, e-commerce solutions (`zaminjob`, `kulcha`), and Telegram bots.
+- 🌱 Focused on: Software Engineer & web development, AI-assisted workflows, and clean, distraction-free UI.
+- 💡 Open to: Freelance projects, practical collaborations, and continuous learning.
 
----
+<br />
 
 ### 🛠 Tech Stack & Tools
 
@@ -36,7 +36,7 @@
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,php,laravel,nodejs,git,github,vscode&perline=10&theme=dark" alt="Tech Stack & Tools" />
 </div>
 
----
+<br />
 
 <!-- Pac-Man Contribution Graph -->
 <div align="center">
@@ -47,10 +47,13 @@
   </picture>
 </div>
 
----
+<br />
 
 ### 📈 Contribution Activity & Analytics
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mnodir&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
+<img width="1080" height="1080" alt="aurora-cabin-snowfall-1080x1080" src="https://github.com/user-attachments/assets/c9627f26-4e8f-4054-94eb-72b71acf69b9" />
+
+
