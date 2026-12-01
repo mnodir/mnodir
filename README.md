@@ -1,5 +1,4 @@
-![Uploading aurora-cabin-snowfall (1).gif…]()
-<!-- Aurora Cabin Snowfall Banner -->
+<img width="792" height="456" alt="aurora-cabin-snowfall (1)" src="https://github.com/user-attachments/assets/9b6f9077-2bcf-4d5d-8692-345e99604d10" />
 <div align="center">
   <!-- SHU QATORGA YANGI GIFNI SUDRAB TASHLANG -->
 </div>
