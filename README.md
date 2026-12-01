@@ -1,7 +1,7 @@
 <!-- Minimalist Animated Name & Surname Banner -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=E6EDF3&background=0D1117&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I'm+Nodirjon+%F0%9F%91%8B; Software Engineer+&+Web+%26+Developer;Building+Modern+Web+%26+AI+Solutions" alt="Nodirjon Animated Banner" />
+    <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=E6EDF3&background=0D1117&center=true&vCenter=true&width=900&height=110&lines=Hi+there%2C+I'm+Nodirjon+%F0%9F%91%8B;Software+Engineer+%26+Web+Developer;Building+Modern+Web+%26+AI+Solutions" alt="Nodirjon Animated Banner" />
   </a>
 </div>
 
@@ -17,8 +17,8 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building: Web platforms, e-commerce solutions (`zaminjob`, `kulchauz`), and Telegram bots.
-- 🌱 Focused on: Software Engineer &Vweb development, AI-assisted workflows, and clean, distraction-free UI.
+- 🔭 Currently building: Web platforms, e-commerce solutions (`zaminjob`, `kulcha`), and Telegram bots.
+- 🌱 Focused on: Software Engineer & web development, AI-assisted workflows, and clean, distraction-free UI.
 - 💡 Open to: Freelance projects, practical collaborations, and continuous learning.
 
 ---
