@@ -1,3 +1,10 @@
+<!-- Aurora Cabin Snowfall Banner -->
+<div align="center">
+  <img src="./aurora-cabin-snowfall-1920x1080.gif" alt="Aurora Cabin Snowfall" width="100%" />
+</div>
+
+<br />
+
 <!-- Minimalist Animated Name & Surname Banner -->
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -17,9 +24,9 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building: Web platforms, e-commerce solutions (`zaminjob`, `kulcha`), and Telegram bots.
-- 🌱 Focused on: Software Engineer & web development, AI-assisted workflows, and clean, distraction-free UI.
-- 💡 Open to: Freelance projects, practical collaborations, and continuous learning.
+- 🔭 **Currently building:** Web platforms, e-commerce solutions (`zaminjob`, `kulcha`), and Telegram bots.
+- 🌱 **Focused on:** Full-stack web development, AI-assisted workflows, and clean, distraction-free UI.
+- 💡 **Open to:** Freelance projects, practical collaborations, and continuous learning.
 
 ---
 
